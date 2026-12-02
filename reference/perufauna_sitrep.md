@@ -10,6 +10,12 @@ package (`avesperu`, `perumammals`, `citesperu`, `perufaunads004`).
 perufauna_sitrep()
 ```
 
+## Value
+
+Invisibly returns `NULL`. Called for its side effect of printing a
+diagnostic report with the R and package versions and the installation
+status of the core biodiversity packages to the console.
+
 ## Examples
 
 ``` r
