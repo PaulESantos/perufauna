@@ -7,9 +7,15 @@ Authors@R:
            comment = c(ORCID = "0000-0002-6635-0375"))
 Description: Cross-references scientific names against Peruvian bird and mammal
     checklists and conservation lists using 'avesperu', 'perumammals',
-    'citesperu', and 'perufaunads004'. Provides integrated matching and summary
-    functions, flags approximate names for manual review, and offers an optional
-    'Shiny' application for batch queries and file exports. The mammal checklist
+    'citesperu', and 'perufaunads004'. Delegates exact and approximate name
+    matching to these packages, with configurable distance thresholds for bird
+    and conservation-list searches, and combines their results into a table of
+    taxonomic groups, occurrence and endemism indicators, international trade
+    restrictions, and national threat categories. Flags approximate matches for
+    manual review and provides species-level summaries to support checklist
+    harmonization and conservation assessments. Includes tools to load the core
+    packages and report their installed versions, and an optional 'shiny'
+    application for batch queries and file exports. The mammal checklist
     follows Pacheco et al. (2021) <doi:10.15381/rpb.v28i4.21019>.
 License: MIT + file LICENSE
 Depends:

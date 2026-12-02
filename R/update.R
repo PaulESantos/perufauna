@@ -4,6 +4,9 @@
 #' \code{perufauna}, and the installation status and version of each core
 #' member package (\code{avesperu}, \code{perumammals}, \code{citesperu}, \code{perufaunads004}).
 #'
+#' @return Invisibly returns \code{NULL}. Called for its side effect of printing
+#'   a diagnostic report with the R and package versions and the installation
+#'   status of the core biodiversity packages to the console.
 #' @export
 #' @examples
 #' \donttest{

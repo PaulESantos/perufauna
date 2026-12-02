@@ -6,6 +6,11 @@
 \usage{
 perufauna_sitrep()
 }
+\value{
+Invisibly returns \code{NULL}. Called for its side effect of printing
+a diagnostic report with the R and package versions and the installation
+status of the core biodiversity packages to the console.
+}
 \description{
 Prints a diagnostic overview of the current R session, the version of
 \code{perufauna}, and the installation status and version of each core

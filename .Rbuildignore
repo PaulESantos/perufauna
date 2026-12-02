@@ -18,4 +18,5 @@
 ^DESIGN_DECISIONS\.md$
 ^\.Rprofile$
 ^app\.R$
+^Untitled-1\.r$
 ^R/_disable_autoload\.R$
